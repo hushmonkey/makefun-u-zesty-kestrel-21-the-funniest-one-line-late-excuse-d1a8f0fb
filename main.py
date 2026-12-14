@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "A pigeon chased my croissant into the lobby and spent twenty minutes as my unofficial manager."
+ENTRY = "The bus driver looked me dead in the eyes, said 'not today,' and drove off with only my dignity on board."
 LINE = ENTRY
 TAG = "late-excuse"
 
